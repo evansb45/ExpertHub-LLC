@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ExpertHub connects ambitious businesses with trusted independent experts.">
+  <meta name="theme-color" content="#ffa515">
+  <meta property="og:site_name" content="ExpertHub LLC">
+  <meta property="og:title" content="ExpertHub LLC — Expertise meets demand">
+  <meta property="og:description" content="ExpertHub connects ambitious businesses with trusted independent experts.">
+  <meta property="og:url" content="https://experthubllc.com/">
+  <meta property="og:type" content="website">
+  <title>ExpertHub LLC</title>
+  <link rel="canonical" href="https://experthubllc.com/">
+  <link rel="icon" type="image/webp" sizes="32x32" href="assets/favicon-32.webp">
+  <link rel="icon" type="image/webp" sizes="192x192" href="assets/favicon-192.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="social-hero.css">
+  <link rel="stylesheet" href="feature-sections.css">
+  <script src="script.js" defer></script>
+  <script src="social.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="ExpertHub home">
+        <span class="brand-mark"><img src="assets/experthub-logo.webp" alt=""></span>
+        <span class="brand-name">Expert<span>Hub</span> LLC</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#experts"><strong>Find an Expert</strong></a>
+        <a href="#for-experts"><strong>For Expert</strong></a>
+        <a href="#businesses"><strong>For Businesses</strong></a>
+        <div class="explore-menu">
+          <button class="explore-trigger" type="button" aria-expanded="false" aria-controls="explore-dropdown">
+            <strong>Explore</strong>
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+              <path d="m5 7.5 5 5 5-5" />
+            </svg>
+          </button>
+          <div class="dropdown" id="explore-dropdown" hidden>
+            <div class="dropdown-scroll">
+              <div class="dropdown-main">
+                <div class="dropdown-intro">
+                  <span class="dropdown-emblem" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.8 8.2-2.1 5.5-5.5 2.1 2.1-5.5 5.5-2.1Z"/></svg>
+                  </span>
+                  <div>
+                    <p class="dropdown-title">Explore ExpertHub</p>
+                    <p class="dropdown-summary">Tools, talent and spaces for your business.</p>
+                  </div>
+                </div>
+                <p class="dropdown-label" id="explore-products-label">Business tools</p>
+                <ul class="dropdown-grid dropdown-products" aria-labelledby="explore-products-label" role="list">
+                  <li>
+                    <a href="business.html" aria-labelledby="explore-crm-name" aria-describedby="explore-crm-copy">
+                      <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M9 10v9m4-5h4m-4 2.5h3"/></svg></span>
+                      <span class="dropdown-arrow" aria-hidden="true">&#8594;</span>
+                      <span class="dropdown-item-copy"><strong id="explore-crm-name">CRM</strong><small id="explore-crm-copy">Manage leads and clients</small></span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="social.html" aria-labelledby="explore-social-name" aria-describedby="explore-social-copy">
+                      <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 18H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-6l-4 3v-3Z"/><path d="M7.5 10h9m-9 3.5h6"/></svg></span>
+                      <span class="dropdown-arrow" aria-hidden="true">&#8594;</span>
+                      <span class="dropdown-item-copy"><strong id="explore-social-name">Social</strong><small id="explore-social-copy">Publish posts and chat</small></span>
+                    </a>
+                  </li>
+                </ul>
+                <p class="dropdown-label" id="explore-services-label">Services</p>
+                <ul class="dropdown-grid dropdown-services" aria-labelledby="explore-services-label" role="list">
+                  <li>
+                    <a href="https://www.hireexperthub.com/" target="_blank" rel="noopener noreferrer" aria-label="Professionals/VA (opens in a new tab)">
+                      <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M5 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/></svg></span>
+                      <span class="dropdown-arrow" aria-hidden="true">&#8599;</span>
+                      <strong>Professionals/VA</strong>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#training">
+                      <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="m2 9 10-4 10 4-10 4L2 9Zm4 2v5c3 3 9 3 12 0v-5m4-2v6"/></svg></span>
+                      <span class="dropdown-arrow" aria-hidden="true">&#8594;</span>
+                      <strong>Training</strong>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#workspaces">
+                      <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h.01m6 0h.01M9 11h.01m6 0h.01M10 21v-5h4v5"/></svg></span>
+                      <span class="dropdown-arrow" aria-hidden="true">&#8594;</span>
+                      <strong>Workspaces</strong>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="dropdown-footer">
+                <span class="dropdown-label">Support</span>
+                <a href="#faq">
+                  <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4.1 1.9c-1 .8-1.6 1.2-1.6 2.6M12 17h.01"/></svg></span>
+                  FAQs
+                </a>
+                <a href="#contact">
+                  <span class="dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+                  Contact
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="sign-in" href="https://www.experthubllc.com/auth?mode=login"><strong>Sign in</strong></a>
+        <a class="button button-small glass-cta" href="https://www.experthubllc.com/auth?mode=signup">Get
+          started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span> <span class="hero-tagline">Human expertise. Intelligent growth.</span></p>
+          <h1 id="hero-title">Expertise meets <em>demand.</em></h1>
+          <p class="hero-lede">
+            Connect with trusted professionals, win new opportunities and grow smarter with AI-powered business
+            tools—all in one place.
+          </p>
+          <div class="hero-actions">
+            <a class="button glass-cta" href="#experts">Find an Expert <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#for-experts">Join as an Expert</a>
+          </div>
+          <a class="business-link" href="#businesses">
+            <span>Growing a business?</span> Explore business tools <b>→</b>
+          </a>
+          <ul class="trust-list" aria-label="ExpertHub benefits">
+            <li><span>✓</span> Trusted professionals</li>
+            <li><span>✓</span> Smarter business tools</li>
+            <li><span>✓</span> Built for growth</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" role="img" aria-label="ExpertHub business dashboard preview">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+
+          <div class="dashboard-card">
+            <div class="dashboard-topline">
+              <div>
+                <p>Expert growth hub</p>
+                <h2>Good morning, Ada</h2>
+              </div>
+              <span class="mini-logo"><img src="assets/experthub-logo.webp" alt=""></span>
+            </div>
+
+            <div class="metric-grid">
+              <article class="metric metric-yellow">
+                <p>New leads</p>
+                <strong>24</strong>
+                <span>+18% this week</span>
+              </article>
+              <article class="metric metric-peach">
+                <p>Appointments</p>
+                <strong>08</strong>
+                <span>3 due today</span>
+              </article>
+            </div>
+
+            <div class="chart-card">
+              <div class="chart-heading"><b>Business activity</b><span>Last 7 days</span></div>
+              <div class="chart" aria-hidden="true">
+                <i style="--h: 35%"></i><i style="--h: 53%"></i><i style="--h: 46%"></i>
+                <i style="--h: 75%"></i><i style="--h: 61%"></i><i style="--h: 88%"></i>
+                <i style="--h: 100%"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-ai-assistant">
+            <span class="ai-status"><i></i> AI assistant online</span>
+            <picture>
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/experthub-ai-typing-still.webp">
+              <img src="assets/experthub-ai-typing-steady.webp" alt="AI assistant typing on a laptop" width="444" height="406">
+            </picture>
+          </div>
+          <div class="ai-insight-pill"><b>✦</b><span><strong>AI co-pilot</strong><small>Automate. Respond.
+                Grow.</small></span></div>
+
+          <div class="expert-chip expert-one">
+            <span class="avatar avatar-orange">AM</span>
+            <span><b>Amina M.</b><small>Business strategist</small></span>
+            <i></i>
+          </div>
+          <div class="expert-chip expert-two">
+            <span class="avatar avatar-dark">DK</span>
+            <span><b>David K.</b><small>Software engineer</small></span>
+            <i></i>
+          </div>
+          <div class="floating-pill verified"><b>✓</b> Verified experts</div>
+          <div class="floating-pill confidence"><b>↗</b> Grow with confidence</div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <a href="#paths">Choose your path <span></span></a>
+        <a href="mailto:info@experthubllc.com">info@experthubllc.com</a>
+      </div>
+    </section>
+
+    <div class="services" id="paths">
+      <section class="service-section service-light" id="experts">
+        <div class="service-inner">
+          <div class="service-copy reveal">
+            <span class="section-number">01</span>
+            <h2>Access to Professionals</h2>
+            <p class="service-lede">Meet professionals and service providers across different fields.</p>
+            <div class="feature-chips"><span>Verified profiles</span><span>30+ fields</span><span>Direct
+                connection</span></div>
+            <a class="service-link glass-cta" href="https://www.experthubllc.com/auth?mode=signup&createorg=true">Find a
+              professional <span>→</span></a>
+          </div>
+          <div class="service-visual talent-visual reveal" aria-hidden="true">
+            <div class="search-panel">
+              <div class="search-field"><span>⌕</span> What expertise do you need?</div>
+              <div class="profile-row featured"><span class="profile-avatar amber">AO</span>
+                <div><b>Amara O.</b><small>Brand Strategist · 4.9 ★</small></div><em>Available</em>
+              </div>
+              <div class="profile-row"><span class="profile-avatar dark">JM</span>
+                <div><b>James M.</b><small>Product Designer · 4.8 ★</small></div><em>Available</em>
+              </div>
+              <div class="profile-row"><span class="profile-avatar cream">SK</span>
+                <div><b>Sarah K.</b><small>Finance Consultant · 5.0 ★</small></div><em>Available</em>
+              </div>
+            </div>
+            <span class="visual-badge badge-top">✓ Experts verified</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-section service-dark" id="for-experts">
+        <div class="opportunity-backdrop" aria-hidden="true"></div>
+        <div class="service-inner opportunity-layout">
+          <div class="service-copy opportunity-copy reveal">
+            <div class="opportunity-kicker"><span class="section-number">02</span><span>For independent
+                professionals</span></div>
+            <h2>Turn expertise into <em>opportunity.</em></h2>
+            <p class="service-lede">Connect with individuals and organisations actively looking for professional
+              services.</p>
+            <ul class="check-list">
+              <li>Showcase your services and experience</li>
+              <li>Receive qualified enquiries</li>
+              <li>Build lasting client relationships</li>
+            </ul>
+            <a class="button glass-cta" href="https://www.experthubllc.com/auth?mode=signup&createorg=true">Create
+              your profile <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="opportunity-proof reveal" aria-label="ExpertHub opportunity highlights">
+            <div class="opportunity-proof-top"><span>Built for better connections</span><i></i></div>
+            <p>One trusted profile. More ways to be discovered by the right clients.</p>
+            <div class="opportunity-stats">
+              <span><b>30+</b><small>professional fields</small></span>
+              <span><b>Direct</b><small>client enquiries</small></span>
+            </div>
+            <div class="opportunity-match"><span>✓</span>
+              <p><b>ExpertHub matched</b><small>Skills meet real business demand</small></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="business-feature" id="businesses" aria-labelledby="business-feature-title">
+        <div class="business-feature-layout">
+          <div class="business-feature-copy">
+            <span class="section-number" aria-hidden="true">03</span>
+            <h2 id="business-feature-title">Business Management Tools</h2>
+            <p>Manage leads, appointments, customers, tasks, automation, and sales activities,</p>
+            <ul class="business-benefits" role="list">
+              <li><b>CRM</b>Keep customer context together</li>
+              <li><b>Sales</b>Move leads through your pipeline</li>
+              <li><b>Tasks</b>Stay on top of every commitment</li>
+            </ul>
+            <a class="service-link glass-cta" href="business.html">Explore more business tools <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="business-illustration" aria-hidden="true">
+            <div class="business-tools-map">
+              <svg class="business-connector-lines" viewBox="0 0 520 480" aria-hidden="true">
+                <path d="M260 240 122 92M260 240 398 92M260 240 92 240M260 240 428 240M260 240 122 388M260 240 398 388">
+                </path>
+                <circle cx="260" cy="240" r="150"></circle>
+              </svg>
+              <div class="business-tools-core">
+                <img src="assets/experthub-logo.webp" alt="">
+                <span>ExpertHub</span>
+                <b>Business Hub</b>
+                <small>Everything works together</small>
+              </div>
+              <div class="business-tool-node tool-ai">
+                <picture>
+                  <source media="(prefers-reduced-motion: reduce)" srcset="assets/experthub-ai-typing-still.webp">
+                  <img src="assets/experthub-ai-typing.gif" alt="" width="444" height="406">
+                </picture>
+                <span><b>AI Assistant</b><small>Automate routine work</small></span>
+              </div>
+              <div class="business-tool-node tool-appointments"><img src="assets/business-appointments.webp"
+                  alt=""><span><b>Appointments</b><small>Schedule meetings</small></span></div>
+              <div class="business-tool-node tool-email"><img src="assets/business-email.webp"
+                  alt=""><span><b>Email</b><small>Manage messages</small></span></div>
+              <div class="business-tool-node tool-leads"><img src="assets/business-leads.webp" alt=""><span><b>Lead
+                    Pipeline</b><small>Track potential customers</small></span></div>
+              <div class="business-tool-node tool-phone"><img src="assets/business-phone.webp" alt=""><span><b>Phone
+                    Calls</b><small>Talk with customers</small></span></div>
+              <div class="business-tool-node tool-tasks"><img src="assets/business-tasks.webp" alt=""><span><b>Task
+                    Manager</b><small>Organise daily work</small></span></div>
+            </div>
+            <div class="business-tools-note"><b>One simple workflow</b><span>From first contact to completed task, every
+                tool stays connected.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="social-hero social-editorial" id="social" aria-labelledby="social-hero-title">
+        <div class="social-advert">
+          <div class="hero-shell">
+            <div class="hero-message">
+              <span class="section-number" aria-hidden="true">04</span>
+              <p class="social-editorial-kicker">ExpertHub Social</p>
+              <h2 id="social-hero-title">Your socials.<br>Your clients.<br><em>One platform.</em></h2>
+              <p>Publish posts across channels and keep client conversations in one inbox, without jumping between apps.</p>
+
+              <div class="hero-ctas">
+                <a class="service-link glass-cta" href="social.html">Explore Socials <span aria-hidden="true">→</span></a>
+              </div>
+            </div>
+
+            <div class="hero-preview" role="group" aria-roledescription="carousel" aria-label="ExpertHub Social previews">
+              <div class="hero-slide post-slide is-active" id="social-hero-post" role="group" aria-label="Post illustration">
+                <div class="post-orbit" aria-hidden="true"></div>
+                <svg class="social-strands" aria-hidden="true"></svg>
+
+                <div class="post-figure">
+                  <img class="post-hand" src="assets/social-post-hand.svg" alt="">
+                  <article class="iphone-device post-phone" aria-label="A hand holding an iPhone to compose a social post">
+                    <div class="iphone-buttons" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <div class="iphone-screen">
+                      <div class="phone-status" aria-hidden="true">
+                        <span>9:41</span><span class="dynamic-island"></span>
+                        <svg viewBox="0 0 33 12" fill="none"><path fill="currentColor" d="M1 8h2v3H1zm3-2h2v5H4zm3-2h2v7H7zm3-2h2v9h-2zm21 3h1.5v3H31z"/><rect x="17" y="3" width="13" height="7" rx="2" stroke="currentColor"/><rect x="19" y="5" width="9" height="3" rx=".5" fill="currentColor"/></svg>
+                      </div>
+
+                      <div class="phone-appbar">
+                        <span class="phone-logo"><img src="assets/experthub-logo.webp" alt=""></span>
+                        <span><small>ExpertHub Social</small><b>Create post</b></span>
+                        <span class="post-draft">Draft</span>
+                      </div>
+
+                      <div class="post-composer">
+                        <small>CAPTION</small>
+                        <p>We’re live! Publish your posts and keep up with clients, all in ExpertHub.</p>
+                        <p class="post-hashtags">#ExpertHub &nbsp;#SocialMadeSimple</p>
+                        <div class="post-attachment">
+                          <small>EXPERTHUB SOCIAL</small><b>Go live<br>everywhere.</b>
+                          <svg viewBox="0 0 100 90" fill="none" aria-hidden="true">
+                            <circle cx="62" cy="49" r="36" stroke="#ffe3a5" stroke-opacity=".31"/>
+                            <circle cx="62" cy="49" r="29" stroke="#ffe3a5" stroke-opacity=".5" stroke-dasharray="2 4"/>
+                            <path d="m39 43 45-18-17 45-9-17-19-10Z" fill="#fff0cb"/><path d="m58 53 16-19-22 15 6 4Z" fill="#dd810d"/>
+                            <path d="M29 23v10m-5-5h10m56 34v10m-5-5h10" stroke="#ffebbf" stroke-linecap="round"/>
+                          </svg>
+                        </div>
+                      </div>
+
+                      <div class="post-destinations">
+                        <div><b>Publish to</b><small>5 selected</small></div>
+                        <div class="post-selected">
+                          <img src="assets/social-x.svg" alt="X (Twitter)">
+                          <img src="assets/social-facebook.webp" alt="Facebook">
+                          <img src="assets/social-tiktok.svg" alt="TikTok">
+                          <img src="assets/social-youtube.webp" alt="YouTube">
+                          <img src="assets/social-google-business.webp" alt="Google Business">
+                        </div>
+                      </div>
+
+                      <div class="post-action"><span>Schedule post</span><span aria-hidden="true">↗</span></div>
+                      <span class="post-home-indicator" aria-hidden="true"></span>
+                    </div>
+                    <span class="iphone-shine" aria-hidden="true"></span>
+                  </article>
+                  <img class="post-thumb" src="assets/social-post-thumb.svg" alt="">
+                </div>
+
+                <div class="social-chip post-chip post-chip-x" aria-hidden="true">
+                  <span class="social-icon platform-image"><img src="assets/social-x.svg" alt=""></span>
+                  <span><b>X (Twitter)</b><small>Text update</small></span><i class="status-dot"></i>
+                </div>
+                <div class="social-chip post-chip post-chip-facebook" aria-hidden="true">
+                  <span class="social-icon platform-image"><img src="assets/social-facebook.webp" alt=""></span>
+                  <span><b>Facebook</b><small>Page post</small></span><i class="status-dot"></i>
+                </div>
+                <div class="social-chip post-chip post-chip-tiktok" aria-hidden="true">
+                  <span class="social-icon platform-image"><img src="assets/social-tiktok.svg" alt=""></span>
+                  <span><b>TikTok</b><small>Short video</small></span><i class="status-dot"></i>
+                </div>
+                <div class="social-chip post-chip post-chip-youtube" aria-hidden="true">
+                  <span class="social-icon platform-image"><img src="assets/social-youtube.webp" alt=""></span>
+                  <span><b>YouTube</b><small>Video upload</small></span><i class="status-dot"></i>
+                </div>
+                <div class="social-chip post-chip post-chip-google" aria-hidden="true">
+                  <span class="social-icon platform-image"><img src="assets/social-google-business.webp" alt=""></span>
+                  <span><b>Google Business</b><small>Business update</small></span><i class="status-dot"></i>
+                </div>
+                <div class="social-chip post-chip post-chip-assistant">
+                  <span class="social-icon platform-image ai-assistant-icon"><img src="assets/experthub-ai-badge.png" alt=""></span>
+                  <span><b>AI Assistant</b><small>Caption review</small></span><i class="status-dot" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <div class="hero-slide chat-slide" id="social-hero-chat" role="group" aria-label="Chat illustration" aria-hidden="true" inert>
+                <div class="integration-stage">
+                  <div class="stage-halo halo-one" aria-hidden="true"></div>
+                  <div class="stage-halo halo-two" aria-hidden="true"></div>
+                  <svg class="social-strands" aria-hidden="true"></svg>
+
+                  <div class="social-chip chip-instagram" data-depth="18">
+                    <span class="social-icon platform-image" aria-hidden="true"><img src="assets/social-instagram.webp" alt=""></span>
+                    <span><b>Instagram</b><small>New enquiry</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-telegram" data-depth="13">
+                    <span class="social-icon platform-image" aria-hidden="true"><img src="assets/social-telegram.webp" alt=""></span>
+                    <span><b>Telegram</b><small>New message</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-assistant" data-depth="14">
+                    <span class="social-icon platform-image ai-assistant-icon"><img src="assets/experthub-ai-badge.png" alt=""></span>
+                    <span><b>AI Assistant</b><small>Reply drafts</small></span><i class="status-dot" aria-hidden="true"></i>
+                  </div>
+
+                  <div class="social-chip chip-whatsapp" data-depth="21">
+                    <span class="social-icon platform-image" aria-hidden="true"><img src="assets/social-whatsapp.webp" alt=""></span>
+                    <span><b>WhatsApp</b><small>Client replied</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-messenger" data-depth="15">
+                    <span class="social-icon platform-image" aria-hidden="true"><img src="assets/social-messenger.webp" alt=""></span>
+                    <span><b>Messenger</b><small>Client message</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-x" data-depth="10">
+                    <span class="social-icon x-social" aria-hidden="true">X</span>
+                    <span><b>X</b><small>New mention</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-sms" data-depth="17">
+                    <span class="social-icon platform-image" aria-hidden="true"><img src="assets/social-sms.webp" alt=""></span>
+                    <span><b>SMS</b><small>New text message</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-email" data-depth="12">
+                    <span class="social-icon email" aria-hidden="true">✉</span>
+                    <span><b>Email</b><small>New client email</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <div class="social-chip chip-experthub" data-depth="20">
+                    <span class="social-icon platform-image experthub-chat" aria-hidden="true"><img src="assets/experthub-logo.webp" alt=""></span>
+                    <span><b>ExpertHub Chat</b><small>Direct enquiry</small></span><i class="status-dot"></i>
+                  </div>
+
+                  <article class="iphone-device" data-depth="7" aria-label="ExpertHub social inbox on an iPhone">
+                    <div class="iphone-buttons" aria-hidden="true"><i></i><i></i><i></i></div>
+                    <div class="iphone-screen">
+                      <div class="phone-status"><span>9:41</span><span class="dynamic-island"></span><span>▮ ᯤ</span></div>
+
+                      <div class="phone-appbar">
+                        <span class="phone-logo"><img src="assets/experthub-logo.webp" alt=""></span>
+                        <span><small>ExpertHub Social</small><b>Client inbox</b></span>
+                        <i>•••</i>
+                      </div>
+
+                      <div class="phone-welcome"><span><small>Good morning</small><b>Every client, one inbox.</b></span><i>8</i></div>
+
+                      <div class="phone-tabs"><b>All</b><span>Unread</span><span>Priority</span></div>
+
+                      <div class="phone-message-list">
+                        <div class="phone-message active">
+                          <span class="client-avatar avatar-one">AM</span>
+                          <span><b>Amara M.</b><small>Can we discuss your services?</small><em>Instagram · now</em></span><i>2</i>
+                        </div>
+                        <div class="phone-message">
+                          <span class="client-avatar avatar-two">KO</span>
+                          <span><b>Kola O.</b><small>Thursday works perfectly.</small><em>WhatsApp · 1m</em></span><i>1</i>
+                        </div>
+                        <div class="phone-message">
+                          <span class="client-avatar avatar-three">NT</span>
+                          <span><b>Nora T.</b><small>I'd like to book a consultation.</small><em>Telegram · 3m</em></span>
+                        </div>
+                        <div class="phone-message">
+                          <span class="client-avatar avatar-four">DJ</span>
+                          <span><b>David J.</b><small>Please send me your availability.</small><em>Messenger · 5m</em></span>
+                        </div>
+                      </div>
+
+                      <div class="phone-compose"><span>Search conversations</span><i>⌕</i></div>
+                      <div class="phone-dock" aria-hidden="true"><b>⌂<small>Home</small></b><b class="selected">◫<small>Inbox</small></b><b>◎<small>Socials</small></b><b>♙<small>Profile</small></b></div>
+
+                      <div class="phone-notifications" aria-live="polite">
+                        <div class="phone-notice notice-instagram"><span class="platform-image"><img src="assets/social-instagram.webp" alt=""></span><p><b>Amara sent a message</b><small>Can we discuss your services?</small></p><i>now</i></div>
+                        <div class="phone-notice notice-whatsapp"><span class="platform-image"><img src="assets/social-whatsapp.webp" alt=""></span><p><b>Kola replied</b><small>Thursday works perfectly.</small></p><i>now</i></div>
+                        <div class="phone-notice notice-telegram"><span class="platform-image"><img src="assets/social-telegram.webp" alt=""></span><p><b>New Telegram enquiry</b><small>Nora wants to book a call.</small></p><i>now</i></div>
+                        <div class="phone-notice notice-messenger"><span class="platform-image"><img src="assets/social-messenger.webp" alt=""></span><p><b>New Messenger lead</b><small>David asked for availability.</small></p><i>now</i></div>
+                      </div>
+                    </div>
+                    <span class="iphone-shine" aria-hidden="true"></span>
+                  </article>
+                </div>
+              </div>
+
+              <div class="hero-controls" role="group" aria-label="Illustration controls" hidden>
+                <button class="hero-slide-button" type="button" aria-controls="social-hero-post" aria-pressed="true"><span aria-hidden="true">01</span> Post</button>
+                <button class="hero-slide-button" type="button" aria-controls="social-hero-chat" aria-pressed="false"><span aria-hidden="true">02</span> Chat</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-channels">
+            <p id="social-channels-label">Connect where your clients are</p>
+            <ul role="list" aria-labelledby="social-channels-label">
+              <li><img src="assets/social-instagram.webp" alt="" width="22" height="22"> Instagram</li>
+              <li><img src="assets/social-whatsapp.webp" alt="" width="22" height="22"> WhatsApp</li>
+              <li><img src="assets/social-telegram.webp" alt="" width="22" height="22"> Telegram</li>
+              <li><img src="assets/social-messenger.webp" alt="" width="22" height="22"> Messenger</li>
+              <li><img src="assets/experthub-logo.webp" alt="" width="22" height="22"> ExpertHub Chat</li>
+              <li><span class="email" aria-hidden="true">✉</span> Email</li>
+              <li><img src="assets/social-sms.webp" alt="" width="22" height="22"> SMS</li>
+              <li><img src="assets/social-x.svg" alt="" width="22" height="22"> X</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-section service-ai" id="ai-productivity">
+        <div class="service-inner service-reverse">
+          <div class="service-copy reveal">
+            <span class="section-number">05</span>
+            <h2>AI-Powered Productivity</h2>
+            <p class="service-lede">Use AI agents to support communication and repetitive business activities.</p>
+            <div class="ai-tags"><span>Smart replies</span><span>Lead follow-up</span><span>Task
+                automation</span><span>24/7 support</span></div>
+            <a class="button glass-cta" href="#get-started">Discover AI tools <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="service-visual ai-visual reveal" aria-hidden="true">
+            <picture class="ai-chatbot-image">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/experthub-ai-typing-still.webp">
+              <img src="assets/experthub-ai-typing-steady.webp" alt="" width="444" height="406" loading="lazy">
+            </picture>
+            <div class="chat-bubble user-message">Summarise today’s new enquiries.</div>
+            <div class="chat-bubble ai-message"><b>ExpertHub AI</b><span>You received 8 enquiries. Three are
+                high-priority and two meetings are ready to schedule.</span></div>
+            <span class="spark spark-one">✦</span><span class="spark spark-two">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-section service-light" id="virtual-assistants">
+        <div class="service-inner">
+          <div class="service-copy reveal">
+            <span class="section-number">06</span>
+            <h2>Hire a trained Virtual Assistant</h2>
+            <p class="service-lede">Find and engage virtual assistants, trained professionals and other team members.
+            </p>
+            <ul class="check-list dark-checks">
+              <li>Pre-screened, work-ready talent</li>
+              <li>Flexible support for changing needs</li>
+              <li>Skills matched to your workflow</li>
+            </ul>
+            <a class="service-link glass-cta" href="https://www.hireexperthub.com/">Hire a virtual assistant
+              <span>→</span></a>
+          </div>
+          <div class="service-visual va-visual reveal" aria-hidden="true">
+            <div class="va-card va-one"><span class="profile-avatar amber">NA</span>
+              <div><b>Nora A.</b><small>Executive Assistant</small><span>Calendar · Inbox · Travel</span></div><em>4.9
+                ★</em>
+            </div>
+            <div class="va-card va-two"><span class="profile-avatar dark">TI</span>
+              <div><b>Tari I.</b><small>Customer Support VA</small><span>CRM · Chat · Reporting</span></div><em>5.0
+                ★</em>
+            </div>
+            <div class="va-status"><b>126</b><span>trained professionals ready</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-section service-training" id="training">
+        <div class="service-inner service-reverse">
+          <div class="service-copy reveal">
+            <span class="section-number">07</span>
+            <h2>Professional Development</h2>
+            <p class="service-lede">Access training and opportunities to improve your skills.</p>
+            <div class="feature-chips"><span>Expert-led</span><span>Practical learning</span><span>Flexible
+                access</span></div>
+            <a class="service-link glass-cta" href="https://trainings.experthubllc.com/" target="_blank"
+              rel="noopener noreferrer">Browse training <span>→</span></a>
+          </div>
+          <div class="service-visual learning-visual reveal" aria-hidden="true">
+            <div class="training-photo">
+              <img src="assets/experthub-training.webp" alt="">
+              <div class="training-photo-shade"></div>
+              <div class="training-photo-copy"><span>Hands-on learning</span><b>Build skills by doing.</b></div>
+            </div>
+            <div class="course-card course-main"><span class="course-label">Learning pathway</span>
+              <h3>Professional Skills &amp; Business Growth</h3>
+              <div class="progress"><i></i></div>
+              <p><span>Expert-led training</span><span>64% complete</span></p>
+            </div>
+            <div class="course-card course-small"><b>Flexible access</b><span>Learn at your own
+                pace</span><small>Practical · Guided · Career-ready</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="service-section service-workspace" id="workspaces" aria-labelledby="workspaces-label workspaces-title">
+        <div class="workspace-showcase">
+          <div class="workspace-heading">
+            <div>
+              <p class="workspace-kicker" id="workspaces-label"><span aria-hidden="true">08</span> Workspace Access</p>
+              <h2 id="workspaces-title">Make room for <span>good work.</span></h2>
+              <p class="workspace-lede">Find a space for your next meeting, a focused workday or a hands-on training session.</p>
+            </div>
+            <a class="button workspace-cta glass-cta" href="https://workspace.experthubllc.com/" target="_blank" rel="noopener noreferrer" aria-label="Find a workspace (opens in a new tab)">
+              Find a workspace <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+
+          <div class="workspace-gallery">
+            <figure class="workspace-tile workspace-tile-feature">
+              <img src="assets/workspace-1.webp" width="960" height="1280" loading="lazy" decoding="async" alt="A meeting room with a U-shaped table and projection screen">
+              <span class="workspace-feature-badge">Featured space</span>
+              <figcaption>
+                <span class="workspace-tile-label">Meet</span>
+                <h3>Meeting rooms</h3>
+                <p>Bring your team together for presentations and planning.</p>
+              </figcaption>
+            </figure>
+            <figure class="workspace-tile workspace-tile-training">
+              <img src="assets/workspace-2.webp" width="810" height="1080" loading="lazy" decoding="async" alt="A training room with round tables, green walls and a projector">
+              <figcaption>
+                <span class="workspace-tile-label">Learn</span>
+                <h3>Training spaces</h3>
+                <p>Host workshops and team sessions.</p>
+              </figcaption>
+            </figure>
+            <figure class="workspace-tile workspace-tile-office">
+              <img src="assets/workspace-3.webp" width="608" height="1080" loading="lazy" decoding="async" alt="A private office with a desk and a sofa">
+              <figcaption>
+                <span class="workspace-tile-label">Focus</span>
+                <h3>Private offices</h3>
+                <p>Settle in for calls or focused work.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <ul class="workspace-facts" role="list" aria-label="Booking benefits">
+            <li>
+              <span class="workspace-fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><b>By the hour</b><span>Book only the time you need.</span></div>
+            </li>
+            <li>
+              <span class="workspace-fact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8 12 2.5 2.5 5-5"/></svg></span>
+              <div><b>Ready to use</b><span>Spaces with essential amenities.</span></div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <section class="faq-section" id="faq">
+      <div class="faq-intro reveal">
+        <p class="eyebrow"><span></span> Frequently asked questions</p>
+        <h2>Answers for your next step.</h2>
+        <p>Everything you need to know about finding professionals, growing your business and making the most of
+          ExpertHub.</p>
+        <div class="faq-help"><span>?</span>
+          <div><b>Still have a question?</b><a href="mailto:info@experthubllc.com">Talk to our team →</a></div>
+        </div>
+      </div>
+      <div class="faq-list reveal">
+        <details open>
+          <summary><span class="faq-number">01</span><b>What is ExpertHub?</b><i>+</i></summary>
+          <p>ExpertHub is an integrated professional services and business growth platform connecting individuals,
+            experts and businesses while providing tools and resources to support professional and business development.
+          </p>
+        </details>
+        <details>
+          <summary><span class="faq-number">02</span><b>Who can use ExpertHub?</b><i>+</i></summary>
+          <p>Individuals seeking professional services, experts and freelancers offering services, entrepreneurs,
+            startups, small businesses and established organisations can join the platform.</p>
+        </details>
+        <details>
+          <summary><span class="faq-number">03</span><b>Can I find professionals to work on my projects?</b><i>+</i>
+          </summary>
+          <p>Yes. You can explore professional profiles and services to find experts whose skills and experience match
+            your requirements.</p>
+        </details>
+        <details>
+          <summary><span class="faq-number">04</span><b>Can experts use ExpertHub to find clients?</b><i>+</i></summary>
+          <p>Yes. Experts can create professional profiles, showcase their services and connect with individuals and
+            businesses seeking professional support.</p>
+        </details>
+        <details>
+          <summary><span class="faq-number">05</span><b>What business tools does ExpertHub provide?</b><i>+</i>
+          </summary>
+          <p>The platform provides access to business CRM, lead management, sales pipelines, AI agents, email and chat
+            communication, social media management, appointment booking, calendars, task management, calls, SMS, form
+            building and team management tools, among other features.</p>
+        </details>
+        <details>
+          <summary><span class="faq-number">06</span><b>Can I hire a virtual assistant or other
+              professionals?</b><i>+</i></summary>
+          <p>Yes. ExpertHub provides opportunities to find and engage virtual assistants and trained professionals to
+            support your business operations.</p>
+        </details>
+        <details>
+          <summary><span class="faq-number">07</span><b>Can I book a workspace through ExpertHub?</b><i>+</i></summary>
+          <p>Yes. The Workspace Marketplace provides access to workspaces available for short-term rental.</p>
+        </details>
+        <details>
+          <summary><span class="faq-number">08</span><b>Does ExpertHub provide training?</b><i>+</i></summary>
+          <p>Yes. ExpertHub provides access to training and business development opportunities designed to improve
+            professional skills and business capabilities.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final-cta" id="get-started">
+      <div class="cta-glow"></div>
+      <div class="final-cta-copy reveal">
+        <p class="eyebrow eyebrow-light"><span></span> Everything within reach</p>
+        <h2>Connect. Work.<br>Automate. Grow.</h2>
+        <p>Find experts. Attract customers. Automate your business. Build your team. Access workspaces. Develop your
+          skills.</p>
+        <div class="final-actions"><a class="button glass-cta signup-pulse-target"
+            href="https://www.experthubllc.com/auth?mode=signup">Create your free account
+            <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="cta-statement reveal"><span>Your people.</span><span>Your tools.</span><span>Your
+          opportunities.</span><b>All in one place.</b></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <span class="brand-mark"><img src="assets/experthub-logo.webp" alt=""></span>
+        <span class="brand-name">Expert<span>Hub</span> LLC</span>
+      </a>
+      <p>Find experts, manage your business, and connect with customers in one place.</p>
+    </div>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <div>
+        <h2>Products</h2>
+        <ul role="list">
+          <li><a href="business.html">Business Workspace (CRM)</a></li>
+          <li><a href="social.html">ExpertHub Social</a></li>
+          <li><a href="business.html#ai-assistant">AI Assistant</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Services</h2>
+        <ul role="list">
+          <li><a href="#experts">Find an expert</a></li>
+          <li><a href="#for-experts">Opportunities for experts</a></li>
+          <li><a href="#virtual-assistants">Virtual assistants</a></li>
+          <li><a href="#training">Training</a></li>
+          <li><a href="#workspaces">Workspaces</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Support</h2>
+        <ul role="list">
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="mailto:info@experthubllc.com">info@experthubllc.com</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="footer-bottom">
+      <span>© 2026 ExpertHub LLC. All rights reserved.</span>
+      <span>Connect. Work. Automate. Grow.</span>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"></path>
+    </svg>
+  </button>
+</body>
+
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage customers, conversations, appointments, and everyday operations in one connected ExpertHub workspace.">
+  <meta name="theme-color" content="#190f20">
+  <meta property="og:site_name" content="ExpertHub LLC">
+  <meta property="og:title" content="Business Workspace | ExpertHub">
+  <meta property="og:description" content="Explore twelve connected business tools and see how they work together in ExpertHub.">
+  <meta property="og:type" content="website">
+  <title>Business Workspace | ExpertHub</title>
+  <link rel="icon" type="image/webp" sizes="32x32" href="assets/favicon-32.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="business.css">
+  <script src="business.js" defer></script>
+</head>
+
+<body>
+  <svg class="business-symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true">
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1c1.4 6.3 4.7 9.6 11 11-6.3 1.4-9.6 4.7-11 11C10.6 16.7 7.3 13.4 1 12 7.3 10.6 10.6 7.3 12 1Z"/></symbol>
+    <symbol id="icon-overview" viewBox="0 0 24 24"><path d="m12 2 10 10-10 10L2 12Z"/><path fill="currentColor" stroke="none" d="m12 7 5 5-5 5-5-5Z"/></symbol>
+    <symbol id="icon-pipeline" viewBox="0 0 24 24"><path d="M3 4h18l-7 8v6l-4 2v-8Z"/></symbol>
+    <symbol id="icon-contact" viewBox="0 0 24 24"><path d="M5 3h14v18H5zM8.5 16a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="9" r="2"/></symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h.01M12 14h.01m4 0h.01M8 17h.01m4 0h.01"/></symbol>
+    <symbol id="icon-appointments" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></symbol>
+    <symbol id="icon-email" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="icon-messages" viewBox="0 0 24 24"><path d="M4 4h16v12H9l-5 4Zm4 5h8m-8 3h5"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M7 3 4 4c-2 1-1 6 4 11s10 6 11 4l1-3-5-2-2 2a14 14 0 0 1-5-5l2-2Z"/></symbol>
+    <symbol id="icon-tasks" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="m8 9 1 1 2-2m2 1h3m-8 6 1 1 2-2m2 1h3"/></symbol>
+    <symbol id="icon-form" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5Zm10 0v5h4m-11 4h8m-8 4h6"/></symbol>
+    <symbol id="icon-automation" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-8Z"/></symbol>
+    <symbol id="icon-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1m0-15a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v1"/></symbol>
+    <symbol id="icon-integrations" viewBox="0 0 24 24"><path d="M8 3v5m8-5v5M6 8h12v3a6 6 0 0 1-12 0Zm6 9v4"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <a class="business-skip" href="#main-content">Skip to content</a>
+  <header class="business-header" id="top">
+    <div class="business-shell business-header-inner">
+      <a class="business-brand" href="index.html#businesses" aria-label="ExpertHub marketing home">
+        <img src="assets/experthub-logo.webp" alt="" width="26" height="26">
+        <span class="business-brand-name">ExpertHub</span>
+      </a>
+      <nav class="business-nav" aria-label="CRM page">
+        <a href="#tools">Workspace</a>
+        <a href="#in-action">In action</a>
+        <a href="#ai-assistant">AI Assistant</a>
+      </nav>
+      <a class="business-button button-outline business-home" href="index.html#businesses" aria-label="Back to home">
+        <svg class="business-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H2m4-4L2 8l4 4"/></svg>
+        <span class="business-home-label">Back to home</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="business-hero" id="hero" aria-labelledby="business-title" tabindex="-1">
+      <div class="business-shell hero-layout">
+        <div class="business-hero-copy">
+          <p class="business-kicker"><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> The connected business workspace</p>
+          <h1 id="business-title">Your entire<br> business.<br> <em>One workspace.</em></h1>
+          <p class="business-lede">Manage customers, conversations, appointments, teams, and everyday operations from one connected workspace — powered by AI.</p>
+          <div class="business-actions">
+            <a class="business-button button-brand" href="https://www.experthubllc.com/auth?mode=signup">Create Your Free Account <span aria-hidden="true">↗</span></a>
+            <a class="business-button button-outline" href="#tools">Explore the Tools <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-note"><svg class="business-icon" aria-hidden="true"><use href="#icon-check"/></svg> Free to start <span aria-hidden="true">·</span> Explore at your own pace</p>
+        </div>
+
+        <figure class="hero-workspace" aria-labelledby="hero-workspace-caption">
+          <div class="dashboard-preview">
+            <div class="dashboard">
+              <div class="dashboard-bar">
+                <span class="dashboard-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <strong>Studio North / Workspace</strong>
+                <span class="dashboard-live">Live workspace</span>
+              </div>
+              <div class="dashboard-layout">
+                <ul class="dashboard-menu" role="list" aria-label="Illustrative workspace menu">
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-overview"/></svg> Overview</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-contact"/></svg> Contact</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-appointments"/></svg> Appointment</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-calendar"/></svg> Calendar</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-pipeline"/></svg> Lead Pipeline</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-email"/></svg> Email</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-messages"/></svg> Messages</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-phone"/></svg> Phone Calls</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-tasks"/></svg> Task Manager</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-form"/></svg> Form Builder</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-automation"/></svg> Automation</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-team"/></svg> Team</li>
+                  <li><svg class="business-icon" aria-hidden="true"><use href="#icon-integrations"/></svg> Integrations</li>
+                </ul>
+                <div class="dashboard-main">
+                  <p class="business-kicker">Workspace overview</p>
+                  <p class="dashboard-title">Your business today</p>
+                  <dl class="dashboard-metrics">
+                    <div><dt>Open leads</dt><dd>24</dd></div>
+                    <div><dt>Bookings</dt><dd>08</dd></div>
+                    <div><dt>Open tasks</dt><dd>12</dd></div>
+                  </dl>
+                  <div class="dashboard-widgets">
+                    <div class="dashboard-widget">
+                      <p><strong>Lead activity</strong><small>This week</small></p>
+                      <div class="dashboard-chart" role="img" aria-label="Illustrative weekly lead activity, peaking on the sixth day">
+                        <i style="--bar-height:39%"></i><i style="--bar-height:58%"></i><i style="--bar-height:47%"></i><i style="--bar-height:71%"></i><i style="--bar-height:59%"></i><i style="--bar-height:88%"></i><i style="--bar-height:75%"></i>
+                      </div>
+                    </div>
+                    <div class="dashboard-widget dashboard-schedule">
+                      <p><strong>Today’s schedule</strong></p>
+                      <ul role="list">
+                        <li><time datetime="10:00">10:00</time> Discovery call</li>
+                        <li><time datetime="11:30">11:30</time> Proposal review</li>
+                        <li><time datetime="14:00">14:00</time> Client check-in</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="dashboard-draft"><strong><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Follow-up drafted</strong><small>ExpertHub AI · Ready for your review</small></p>
+                </div>
+              </div>
+            </div>
+            <ul class="dashboard-notices" role="list" aria-label="Example workspace notifications">
+              <li><svg class="business-icon" aria-hidden="true"><use href="#icon-overview"/></svg> New lead received</li>
+              <li><svg class="business-icon" aria-hidden="true"><use href="#icon-appointments"/></svg> Booking confirmed</li>
+              <li><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> AI follow-up ready</li>
+            </ul>
+          </div>
+          <figcaption class="business-caption" id="hero-workspace-caption">01 / Product overview <span aria-hidden="true">·</span> Illustrative data</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="business-tools" id="tools" aria-labelledby="tools-title" tabindex="-1">
+      <div class="business-shell">
+        <div class="tools-intro">
+          <div>
+            <p class="business-kicker">02 / The connected workspace</p>
+            <h2 id="tools-title">Run your business<br> from one workspace.</h2>
+          </div>
+          <p>Watch each group cycle through its tool previews as you scroll, or select any tool to explore it at your own pace.</p>
+        </div>
+        <div id="tool-explorer"></div>
+        <noscript><p>Enable JavaScript to switch between the twelve interactive tool previews.</p></noscript>
+      </div>
+    </section>
+
+    <section class="business-workflow" id="in-action" aria-labelledby="workflow-title" tabindex="-1">
+      <div class="business-shell">
+        <p class="business-kicker">03 / A day in ExpertHub</p>
+        <h2 id="workflow-title">From first message to booked call</h2>
+        <p class="business-section-copy">Nina wants to learn about your services. Here’s what happens when she gets in touch.</p>
+        <figure class="workflow-demo" aria-labelledby="workflow-caption">
+          <ol class="workflow-steps" role="list">
+            <li class="workflow-step">
+              <div class="workflow-step-heading">
+                <div><p class="workflow-step-number">Step 1</p><h3>Nina sends a message</h3></div>
+                <svg class="business-icon" aria-hidden="true"><use href="#icon-messages"/></svg>
+              </div>
+              <p class="workflow-step-copy">She fills out a form on your website. Her message appears in ExpertHub.</p>
+              <p class="workflow-example"><small>Message from Nina</small><strong>“Can we set up a call?”</strong></p>
+            </li>
+            <li class="workflow-step">
+              <div class="workflow-step-heading">
+                <div><p class="workflow-step-number">Step 2</p><h3>Nina books a call</h3></div>
+                <svg class="business-icon" aria-hidden="true"><use href="#icon-appointments"/></svg>
+              </div>
+              <p class="workflow-step-copy">You send her a booking link. She picks a time that works for her.</p>
+              <p class="workflow-example"><small>Call confirmed</small><strong>Thursday at <time datetime="10:00">10:00 AM</time></strong></p>
+            </li>
+            <li class="workflow-step">
+              <div class="workflow-step-heading">
+                <div><p class="workflow-step-number">Step 3</p><h3>You know what’s next</h3></div>
+                <svg class="business-icon" aria-hidden="true"><use href="#icon-tasks"/></svg>
+              </div>
+              <p class="workflow-step-copy">ExpertHub adds a task to your list so you don’t forget to follow up.</p>
+              <p class="workflow-example"><small>On your to-do list</small><strong>Send Nina a welcome email</strong></p>
+            </li>
+          </ol>
+          <figcaption id="workflow-caption">The message, booking, and follow-up all stay in ExpertHub.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="business-assistant" id="ai-assistant" aria-labelledby="assistant-title" tabindex="-1">
+      <div class="business-shell assistant-layout">
+        <div class="assistant-copy">
+          <p class="business-kicker">04 / Your AI business assistant</p>
+          <h2 id="assistant-title">Meet the intelligence behind your workspace.</h2>
+          <p class="business-section-copy">Your AI Assistant helps you work smarter, stay organized, and move faster by supporting everyday business activities across ExpertHub.</p>
+          <ul class="assistant-prompts" role="list" aria-label="Ways the AI Assistant can help">
+            <li><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Organize today’s tasks</li>
+            <li><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Summarize a conversation</li>
+            <li><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Draft a customer follow-up</li>
+            <li><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Find customer information</li>
+            <li><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Plan the next workflow step</li>
+          </ul>
+        </div>
+        <div class="assistant-demo">
+          <picture class="assistant-art">
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/experthub-ai-typing-still.webp">
+            <img src="assets/experthub-ai-typing-steady.webp" alt="ExpertHub’s AI robot at its laptop" width="444" height="406" loading="lazy" decoding="async">
+          </picture>
+          <figure class="assistant-chat" aria-labelledby="chat-title">
+            <figcaption class="assistant-chat-bar" id="chat-title"><strong><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> ExpertHub AI</strong><span>Illustrative chat</span></figcaption>
+            <div class="assistant-chat-body">
+              <p class="chat-question" data-chat-text>What should I follow up on today?</p>
+              <div class="chat-answer"><strong data-chat-text>Start with Oak &amp; Field</strong><p data-chat-text>Maya confirmed Thursday at 10:00. I drafted a reply and added “Send welcome packet” to your review list.</p></div>
+              <p class="chat-status"><svg class="business-icon" aria-hidden="true"><use href="#icon-check"/></svg> Draft ready for your review</p>
+              <div class="chat-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            </div>
+          </figure>
+        </div>
+        <p class="business-caption assistant-caption">You review. You decide.</p>
+      </div>
+    </section>
+
+    <section class="business-close" aria-labelledby="close-title">
+      <div class="business-shell close-card">
+        <p class="business-kicker"><svg class="business-icon" aria-hidden="true"><use href="#icon-spark"/></svg> Bring it all together</p>
+        <h2 id="close-title">Everything your business needs.<br> Finally, in one place.</h2>
+        <p>Bring your tools, people, and everyday operations together with ExpertHub.</p>
+        <div class="business-actions">
+          <a class="business-button button-dark" href="https://www.experthubllc.com/auth?mode=signup">Create Your Free Account <span aria-hidden="true">↗</span></a>
+          <a class="business-button button-outline" href="#tools">Explore the Workspace <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="business-footer">
+    <div class="business-shell">
+      <div class="business-footer-main">
+        <div class="business-footer-brand">
+          <a class="business-brand" href="index.html#businesses" aria-label="ExpertHub marketing home">
+            <img src="assets/experthub-logo.webp" alt="" width="26" height="26">
+            <span class="business-brand-name">ExpertHub</span>
+          </a>
+          <p>One connected business workspace.</p>
+        </div>
+        <nav class="business-nav" aria-label="CRM footer">
+          <a href="#tools">Workspace</a>
+          <a href="#in-action">In action</a>
+          <a href="#ai-assistant">AI Assistant</a>
+        </nav>
+        <a class="business-button button-outline business-to-top" href="#hero" aria-label="Back to hero">
+          <svg class="business-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 14V2m-4 4 4-4 4 4"/></svg>
+        </a>
+      </div>
+      <div class="business-footer-meta"><span>© ExpertHub LLC</span><span>Illustrative product UI</span></div>
+    </div>
+  </footer>
+</body>
+
+</html>
